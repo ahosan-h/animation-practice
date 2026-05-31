@@ -1,4 +1,4 @@
-import ScrollLine from "@/components/ScrollLine";
+import ScrollLine1 from "@/components/ScrollLine1";
 
 export default function HomePage() {
   return (
@@ -7,7 +7,7 @@ export default function HomePage() {
         Scroll down to see the indecator 👻
       </div>
 
-      <ScrollLine />
+      <ScrollLine1 />
       <div className="h-140 text-2xl flex items-center justify-center">
         👻👻 End here 👻👻
       </div>
