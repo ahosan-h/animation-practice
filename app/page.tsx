@@ -1,4 +1,4 @@
-import ScrollLine1 from "@/components/ScrollLine1";
+import LandingPage from "@/components/Landing";
 
 export default function HomePage() {
   return (
@@ -7,7 +7,7 @@ export default function HomePage() {
         Scroll down to see the indecator 👻
       </div>
 
-      <ScrollLine1 />
+      <LandingPage />
       <div className="h-140 text-2xl flex items-center justify-center">
         👻👻 End here 👻👻
       </div>
